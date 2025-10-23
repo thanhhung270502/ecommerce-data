@@ -1,0 +1,31 @@
+node_modules
+dist/**
+dump.rdb
+
+.env
+src/generated
+src/prisma/schema-test.prisma
+src/prisma/schema-test.prisma-e
+
+tmp/
+
+.DS_Store
+.idea
+
+.vscode
+
+# Payabli
+payabli/*.log
+payabli/PayabliOpenAPISpec.yaml
+
+# Python
+venv/
+
+# Cursor
+.cursor
+.cursorignore
+
+# Coverage
+coverage
+
+.claude

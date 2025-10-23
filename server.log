@@ -1,0 +1,45 @@
+
+> ecommerce-data@1.0.0 dev
+> ts-node-dev --respawn --transpile-only src/index.ts
+
+[INFO] 19:06:46 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.2)
+Server listening on port 3000
+[INFO] 19:16:36 Restarting: /Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/app.ts has been modified
+Server listening on port 3000
+[INFO] 19:19:22 Restarting: /Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/app.ts has been modified
+Error: Cannot find module '@reviva-main/reviva-common'
+Require stack:
+- /Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/middlewares/logger.ts
+- /Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/app.ts
+- /Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/index.ts
+    at Function.Module._resolveFilename (node:internal/modules/cjs/loader:1225:15)
+    at Function.Module._load (node:internal/modules/cjs/loader:1051:27)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/middlewares/logger.ts:1:1)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._compile (/Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module.m._compile (/private/var/folders/gp/wxc701mx3ps4b6l9789fwndc0000gp/T/ts-node-dev-hook-9734645352155153.js:69:33)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at require.extensions..jsx.require.extensions..js (/private/var/folders/gp/wxc701mx3ps4b6l9789fwndc0000gp/T/ts-node-dev-hook-9734645352155153.js:114:20)
+[ERROR] 19:19:22 Error: Cannot find module '@reviva-main/reviva-common'
+Require stack:
+- /Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/middlewares/logger.ts
+- /Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/app.ts
+- /Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/index.ts
+[INFO] 19:21:48 Restarting: /Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/src/middlewares/logger.ts has been modified
+
+/Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/node_modules/resolve/lib/sync.js:111
+    var err = new Error("Cannot find module '" + x + "' from '" + parent + "'");
+              ^
+Error: Cannot find module 'src/index.ts' from '/Users/hungly/Desktop/Projects/HoLuon/ecommerce-data'
+    at Function.resolveSync [as sync] (/Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/node_modules/resolve/lib/sync.js:111:15)
+    at resolveRequest (/Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/node_modules/ts-node-dev/lib/resolveMain.js:18:24)
+    at Object.exports.resolveMain (/Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/node_modules/ts-node-dev/lib/resolveMain.js:30:20)
+    at Object.<anonymous> (/Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/node_modules/ts-node-dev/lib/wrap.js:33:26)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._compile (/Users/hungly/Desktop/Projects/HoLuon/ecommerce-data/node_modules/source-map-support/source-map-support.js:568:25)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Object.require.extensions..jsx.require.extensions..js (/private/var/folders/gp/wxc701mx3ps4b6l9789fwndc0000gp/T/ts-node-dev-hook-9734645352155153.js:95:24)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Function.Module._load (node:internal/modules/cjs/loader:1104:12)

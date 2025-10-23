@@ -1,0 +1,35 @@
+{
+    "compilerOptions": {
+        "outDir": "./dist",
+        "baseUrl": ".",
+        "target": "es2016",
+        "module": "commonjs",
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "strict": true,
+        "strictNullChecks": true,
+        "skipLibCheck": true,
+        "noImplicitAny": false,
+        "moduleResolution": "node",
+        "paths": {
+            "@/*": ["src/*"]
+        },
+        "typeRoots": ["./node_modules/@types/", "./types"],
+        "types": ["node"],
+        "sourceMap": true,
+        "inlineSources": true,
+        "experimentalDecorators": true,
+        "emitDecoratorMetadata": true,
+        "sourceRoot": "/",
+        "allowJs": true
+    },
+    "include": [
+        "src/**/*",
+        "src/common/**/*",
+        "index.d.ts",
+        "test/**/*.ts",
+        "uploads/**/*",
+        "instrument.js"
+    ],
+    "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
